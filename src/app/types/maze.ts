@@ -18,6 +18,6 @@ export interface Maze {
     grid: MazeCell [][];
     rows: number;
     cols: number; 
-    starts: Position;
+    start: Position;
     goal: Position
 }
